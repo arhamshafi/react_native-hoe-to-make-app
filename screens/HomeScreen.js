@@ -7,88 +7,275 @@ export const skills = [
     {
         name: "React.js",
         emoji: "⚛️",
-        info: "Modern frontend development with hooks, reusable components, context API, routing, and state management."
+        category: "Frontend",
+        since: "2024",
+        level: 85,
+        levelLabel: "Advanced",
+        info: "Modern frontend development with hooks, reusable components, context API, routing, and state management.",
+        tags: ["Hooks", "Context API", "Redux", "Component Design", "SPA"],
+        highlights: [
+            "Reusable component libraries with custom hooks",
+            "State management via Context API & Redux Toolkit",
+            "Performance optimization with useMemo, useCallback",
+            "React Query for server-state management",
+        ],
     },
     {
         name: "Next.js",
         emoji: "▲",
-        info: "Building SEO-friendly production apps with SSR, SSG, App Router, API Routes, and server-side rendering."
+        category: "Frontend / Fullstack",
+        since: "2024",
+        level: 80,
+        levelLabel: "Advanced",
+        info: "Building SEO-friendly production apps with SSR, SSG, App Router, API Routes, and server-side rendering.",
+        tags: ["SSR", "SSG", "ISR", "App Router", "SEO", "API Routes"],
+        highlights: [
+            "Built Adam Palace — a production SSR website",
+            "SEO optimization with metadata, sitemaps, open graph",
+            "App Router architecture with server & client components",
+            "Image optimization and edge caching strategies",
+        ],
     },
     {
         name: "React Native",
         emoji: "📱",
-        info: "Cross-platform mobile app development using Expo, native navigation, and clean UI layouts."
+        category: "Mobile",
+        since: "2025",
+        level: 70,
+        levelLabel: "Proficient",
+        info: "Cross-platform mobile app development using Expo, native navigation, and clean UI layouts.",
+        tags: ["Expo", "Navigation", "FlatList", "SafeAreaView", "Mobile UI"],
+        highlights: [
+            "Built cross-platform apps with Expo managed workflow",
+            "Native navigation with React Navigation stack & tabs",
+            "Custom UI components with StyleSheet",
+            "Device API access via Expo SDK",
+        ],
     },
     {
         name: "Expo",
         emoji: "🚀",
-        info: "Experience with Expo SDK, vector icons, device APIs, updates, push notifications, and app builds."
+        category: "Mobile / Tools",
+        since: "2025",
+        level: 68,
+        levelLabel: "Proficient",
+        info: "Experience with Expo SDK, vector icons, device APIs, updates, push notifications, and app builds.",
+        tags: ["SDK", "Vector Icons", "Push Notifications", "OTA Updates", "EAS Build"],
+        highlights: [
+            "Managed workflow with Expo Go for fast development",
+            "Expo Vector Icons and custom font loading",
+            "Push notifications with Expo Notifications API",
+            "OTA updates and EAS build configuration",
+        ],
     },
     {
         name: "Framer Motion",
         emoji: "🎞️",
-        info: "Smooth UI animations, transitions, scroll effects, variants, and interactive animations for web."
+        category: "Animation",
+        since: "2024",
+        level: 72,
+        levelLabel: "Proficient",
+        info: "Smooth UI animations, transitions, scroll effects, variants, and interactive animations for web.",
+        tags: ["Variants", "Transitions", "Scroll Effects", "Gestures", "Layout Anim"],
+        highlights: [
+            "Page transitions and staggered list animations",
+            "Scroll-triggered reveal animations",
+            "Interactive hover and tap gesture effects",
+            "Shared layout animations between routes",
+        ],
     },
     {
         name: "HTML",
         emoji: "📄",
-        info: "Clean semantic structure, SEO-friendly markup, and component-based layout building."
+        category: "Frontend",
+        since: "2023",
+        level: 92,
+        levelLabel: "Expert",
+        info: "Clean semantic structure, SEO-friendly markup, and component-based layout building.",
+        tags: ["Semantic HTML", "SEO Markup", "Forms", "Accessibility", "Meta Tags"],
+        highlights: [
+            "Semantic HTML5 for accessibility and SEO",
+            "Well-structured forms with validation attributes",
+            "Open Graph and meta tags for social sharing",
+            "Clean, readable markup in all projects",
+        ],
     },
     {
         name: "CSS",
         emoji: "🎨",
-        info: "Responsive layouts, animations, flexbox, grid, custom themes, and modern styling techniques."
+        category: "Frontend",
+        since: "2023",
+        level: 88,
+        levelLabel: "Advanced",
+        info: "Responsive layouts, animations, flexbox, grid, custom themes, and modern styling techniques.",
+        tags: ["Flexbox", "Grid", "Animations", "Variables", "Responsive"],
+        highlights: [
+            "Complex responsive layouts with grid and flexbox",
+            "CSS animations and keyframe transitions",
+            "Custom properties (CSS variables) for theming",
+            "Mobile-first responsive design approach",
+        ],
     },
     {
         name: "Bootstrap",
         emoji: "🅱️",
-        info: "Quick responsive UI building, grid system, components, utilities, and theme customization."
+        category: "Frontend",
+        since: "2023",
+        level: 78,
+        levelLabel: "Proficient",
+        info: "Quick responsive UI building, grid system, components, utilities, and theme customization.",
+        tags: ["Grid System", "Components", "Utilities", "Themes", "Responsive"],
+        highlights: [
+            "Rapid UI prototyping with Bootstrap components",
+            "Grid system for complex responsive layouts",
+            "Custom theme overrides with SASS variables",
+            "Utility classes for spacing and typography",
+        ],
     },
     {
         name: "Tailwind CSS",
         emoji: "🌈",
-        info: "Utility-first styling, clean UI, responsive layouts, and rapid component-based development."
+        category: "Styling",
+        since: "2024",
+        level: 90,
+        levelLabel: "Expert",
+        info: "Utility-first styling, clean UI, responsive layouts, and rapid component-based development.",
+        tags: ["Responsive", "Dark Mode", "Custom Config", "Animations", "JIT"],
+        highlights: [
+            "Full design systems without writing custom CSS",
+            "Dark mode implementation with class strategy",
+            "Custom Tailwind config for brand design systems",
+            "JIT mode for optimized production builds",
+        ],
     },
     {
         name: "JavaScript (ES6+)",
         emoji: "💛",
-        info: "Promises, async/await, OOP, modules, DOM, and modern JS best practices."
+        category: "Language",
+        since: "2023",
+        level: 83,
+        levelLabel: "Advanced",
+        info: "Promises, async/await, OOP, modules, DOM, and modern JS best practices.",
+        tags: ["ES6+", "Async/Await", "Closures", "Promises", "DOM API"],
+        highlights: [
+            "Deep understanding of async patterns and event loop",
+            "Functional programming — map, filter, reduce",
+            "Closures, prototypal inheritance, scope chain",
+            "Modern ES6+ features in every project",
+        ],
     },
     {
         name: "Node.js",
         emoji: "💚",
-        info: "Backend development, file handling, real-time systems, server optimization, and API integration."
+        category: "Backend",
+        since: "2024",
+        level: 75,
+        levelLabel: "Proficient",
+        info: "Backend development, file handling, real-time systems, server optimization, and API integration.",
+        tags: ["File System", "Streams", "NPM", "Event Emitters", "Servers"],
+        highlights: [
+            "Built HTTP servers without any framework",
+            "File system operations and stream handling",
+            "Understanding Node's non-blocking I/O model",
+            "Custom npm scripts and module management",
+        ],
     },
     {
         name: "Express.js",
         emoji: "🚂",
-        info: "REST APIs, authentication, middleware, error handling, and scalable backend structure."
+        category: "Backend",
+        since: "2024",
+        level: 78,
+        levelLabel: "Proficient",
+        info: "REST APIs, authentication, middleware, error handling, and scalable backend structure.",
+        tags: ["REST APIs", "JWT", "Middleware", "MVC", "CORS"],
+        highlights: [
+            "Built REST APIs consumed by React frontends",
+            "JWT-based authentication & refresh token flow",
+            "Custom middleware for logging, error handling",
+            "MVC pattern with clean controller separation",
+        ],
     },
     {
         name: "NestJS",
         emoji: "🦁",
-        info: "Modular backend, controllers, services, DTOs, guards, and enterprise-level architecture."
+        category: "Backend",
+        since: "2025",
+        level: 65,
+        levelLabel: "Intermediate",
+        info: "Modular backend, controllers, services, DTOs, guards, and enterprise-level architecture.",
+        tags: ["Modules", "Guards", "Interceptors", "DTOs", "Pipes"],
+        highlights: [
+            "Modular architecture with feature-based module structure",
+            "JWT authentication with Guards and Decorators",
+            "Custom interceptors for response transformation",
+            "Building enterprise e-commerce backend",
+        ],
     },
     {
         name: "MongoDB",
         emoji: "🍃",
-        info: "Database schema design, aggregation, indexing, Mongoose models, and optimized queries."
+        category: "Database",
+        since: "2024",
+        level: 72,
+        levelLabel: "Proficient",
+        info: "Database schema design, aggregation, indexing, Mongoose models, and optimized queries.",
+        tags: ["Mongoose", "Aggregation", "Indexing", "Schemas", "Relations"],
+        highlights: [
+            "Mongoose schema design with validation & virtuals",
+            "Aggregation pipelines for complex data queries",
+            "Database indexing for query performance",
+            "Handling references vs embedded documents patterns",
+        ],
     },
     {
         name: "Git & GitHub",
         emoji: "📦",
-        info: "Branching, pull requests, resolving conflicts, version control, and team collaboration."
+        category: "DevOps / Tools",
+        since: "2023",
+        level: 78,
+        levelLabel: "Proficient",
+        info: "Branching, pull requests, resolving conflicts, version control, and team collaboration.",
+        tags: ["Branching", "PRs", "Rebasing", "CI/CD", "Collaboration"],
+        highlights: [
+            "Feature branch workflow with clean commit history",
+            "Pull request reviews and code collaboration",
+            "Git rebase for clean, linear history",
+            "GitHub Actions for basic CI/CD pipelines",
+        ],
     },
     {
         name: "REST APIs",
         emoji: "🔌",
-        info: "Building secure, scalable APIs with validation, authentication, and clean architecture."
+        category: "Backend",
+        since: "2024",
+        level: 80,
+        levelLabel: "Advanced",
+        info: "Building secure, scalable APIs with validation, authentication, and clean architecture.",
+        tags: ["HTTP Methods", "Auth", "Validation", "Status Codes", "JSON"],
+        highlights: [
+            "RESTful endpoint design with proper HTTP methods",
+            "Request validation and sanitization",
+            "Token-based authentication (JWT)",
+            "API documentation with structured responses",
+        ],
     },
     {
         name: "UI/UX Design (Basic)",
         emoji: "✨",
-        info: "Designing clean, modern layouts with good spacing, colors, and user-friendly experiences."
-    }
+        category: "Design",
+        since: "2024",
+        level: 60,
+        levelLabel: "Intermediate",
+        info: "Designing clean, modern layouts with good spacing, colors, and user-friendly experiences.",
+        tags: ["Layout", "Spacing", "Color Theory", "Typography", "User Flow"],
+        highlights: [
+            "Clean layout design with consistent spacing",
+            "Color palette selection for modern UIs",
+            "Typography pairing for readability",
+            "User-friendly navigation and flow design",
+        ],
+    },
 ];
 
 const experiences = [
@@ -254,7 +441,6 @@ export default function HomeScreen({ navigation }) {
                     </View>
                 ))}
 
-                {/* ── PROJECTS ───────────────────────────────────────────── */}
                 <View style={globalStyle1.sectionTitle}>
                     <Text style={globalStyle1.sectionTitleEmoji}>🏗</Text>
                     <Text style={globalStyle1.sectionTitleText}>Featured Projects</Text>
@@ -282,7 +468,6 @@ export default function HomeScreen({ navigation }) {
                     </View>
                 ))}
 
-                {/* ── EDUCATION ──────────────────────────────────────────── */}
                 <View style={globalStyle1.sectionTitle}>
                     <Text style={globalStyle1.sectionTitleEmoji}>📖</Text>
                     <Text style={globalStyle1.sectionTitleText}>Education</Text>
@@ -303,7 +488,6 @@ export default function HomeScreen({ navigation }) {
                     </View>
                 </View>
 
-                {/* ── ABOUT ME ───────────────────────────────────────────── */}
                 <View style={globalStyle1.sectionTitle}>
                     <Text style={globalStyle1.sectionTitleEmoji}>🌐</Text>
                     <Text style={globalStyle1.sectionTitleText}>About Me</Text>

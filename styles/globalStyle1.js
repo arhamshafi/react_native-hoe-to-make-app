@@ -1,14 +1,15 @@
 import { StyleSheet } from "react-native";
 
+// Premium color palette
 const colors = {
     bg: "#080810",
     surface: "#0E0E1A",
-    surfaceAlt: "#000018",
-    border: "#1a1a43",
+    surfaceAlt: "#12121F",
+    border: "#1C1C2E",
     borderAccent: "#2A2A45",
-    accent1: "#c7b31f",
-    accent2: "#7B6FFF",
-    accentGlow: "#C9A84C22",
+    accent1: "#C9A84C",      // Warm gold
+    accent2: "#7B6FFF",      // Electric violet
+    accentGlow: "#C9A84C22", // Gold glow
     textPrimary: "#F0EEF8",
     textSecondary: "#8A88A0",
     textMuted: "#505065",
@@ -16,12 +17,14 @@ const colors = {
 };
 
 export const globalStyle1 = StyleSheet.create({
+    // ─── LAYOUT ───────────────────────────────────────────────────────────────
     main: {
         flex: 1,
         backgroundColor: colors.bg,
         paddingHorizontal: 20,
     },
 
+    // ─── HEADER ───────────────────────────────────────────────────────────────
     headerContainer: {
         marginTop: 10,
         marginBottom: 36,
@@ -98,6 +101,7 @@ export const globalStyle1 = StyleSheet.create({
         borderColor: colors.border,
     },
 
+    // ─── SECTION TITLES ───────────────────────────────────────────────────────
     sectionTitle: {
         flexDirection: "row",
         alignItems: "center",
@@ -122,6 +126,7 @@ export const globalStyle1 = StyleSheet.create({
         marginLeft: 14,
     },
 
+    // ─── SKILLS ───────────────────────────────────────────────────────────────
     skillsContainer: {
         marginBottom: 4,
     },
@@ -143,12 +148,13 @@ export const globalStyle1 = StyleSheet.create({
     },
     skillText: {
         color: colors.textPrimary,
-        fontSize: 10,
+        fontSize: 11,
         fontWeight: "600",
         textAlign: "center",
         letterSpacing: 0.3,
     },
 
+    // ─── EXPERIENCE ───────────────────────────────────────────────────────────
     experienceCard: {
         backgroundColor: colors.surface,
         borderRadius: 16,
@@ -217,6 +223,7 @@ export const globalStyle1 = StyleSheet.create({
         borderLeftColor: colors.accent1 + "66",
     },
 
+    // ─── PROJECTS ─────────────────────────────────────────────────────────────
     projectCard: {
         backgroundColor: colors.surface,
         borderRadius: 16,
@@ -290,6 +297,7 @@ export const globalStyle1 = StyleSheet.create({
         letterSpacing: 0.3,
     },
 
+    // ─── EDUCATION ────────────────────────────────────────────────────────────
     educationCard: {
         backgroundColor: colors.surface,
         borderRadius: 16,
@@ -339,6 +347,7 @@ export const globalStyle1 = StyleSheet.create({
         borderColor: colors.border,
     },
 
+    // ─── INFO CARD ────────────────────────────────────────────────────────────
     infoCard: {
         backgroundColor: colors.surface,
         borderRadius: 16,
@@ -374,6 +383,7 @@ export const globalStyle1 = StyleSheet.create({
         lineHeight: 20,
     },
 
+    // ─── DETAIL SCREEN ────────────────────────────────────────────────────────
     detailContainer: {
         flex: 1,
         backgroundColor: colors.bg,
@@ -436,6 +446,7 @@ export const globalStyle1 = StyleSheet.create({
         borderLeftColor: colors.accent1,
     },
 
+    // ─── STAT STRIP ───────────────────────────────────────────────────────────
     statsStrip: {
         flexDirection: "row",
         backgroundColor: colors.surface,
@@ -470,6 +481,110 @@ export const globalStyle1 = StyleSheet.create({
         marginTop: 4,
     },
 
+    // ─── SKILL DETAILS SCREEN ─────────────────────────────────────────────────
+    sdScroll: {
+        paddingHorizontal: 20,
+        paddingTop: 10,
+    },
+    sdBackArrow: {
+        color: "#C9A84C",
+        fontSize: 18,
+        marginRight: 6,
+        lineHeight: 20,
+    },
+    sdHeroBlock: {
+        alignItems: "center",
+        marginBottom: 28,
+    },
+    sdEmojiRing: {
+        width: 110,
+        height: 110,
+        borderRadius: 55,
+        backgroundColor: "#C9A84C22",
+        borderWidth: 1,
+        borderColor: "#c7b31f50",
+        alignItems: "center",
+        justifyContent: "center",
+        marginBottom: 18,
+        shadowColor: "#C9A84C",
+        shadowOffset: { width: 0, height: 0 },
+        shadowOpacity: 0.25,
+        shadowRadius: 20,
+    },
+    sdHeroName: {
+        color: "#F0EEF8",
+        fontSize: 34,
+        fontWeight: "700",
+        letterSpacing: 0.3,
+        marginBottom: 6,
+        textAlign: "center",
+    },
+    sdSince: {
+        color: "#505065",
+        fontSize: 12,
+        letterSpacing: 1,
+        textTransform: "uppercase",
+        fontWeight: "500",
+    },
+    sdCategoryText: {
+        color: "#7B6FFF",
+        fontSize: 11,
+        fontWeight: "700",
+        letterSpacing: 2,
+        textTransform: "uppercase",
+    },
+    sdCardHeader: {
+        flexDirection: "row",
+        justifyContent: "space-between",
+        alignItems: "center",
+        marginBottom: 16,
+    },
+    sdLevelRow: {
+        flexDirection: "row",
+        alignItems: "center",
+        gap: 12,
+    },
+    sdBarTrack: {
+        flex: 1,
+        height: 6,
+        backgroundColor: "#1C1C2E",
+        borderRadius: 3,
+        overflow: "hidden",
+    },
+    sdBarFill: {
+        height: "100%",
+        backgroundColor: "#c7b31f",
+        borderRadius: 3,
+    },
+    sdPercent: {
+        color: "#c7b31f",
+        fontSize: 14,
+        fontWeight: "700",
+        width: 38,
+        textAlign: "right",
+    },
+    sdTagsWrap: {
+        flexDirection: "row",
+        flexWrap: "wrap",
+        marginTop: 10,
+        gap: 8,
+    },
+    sdHighlightRow: {
+        flexDirection: "row",
+        alignItems: "flex-start",
+        marginTop: 10,
+    },
+    sdHighlightDot: {
+        width: 6,
+        height: 6,
+        borderRadius: 3,
+        backgroundColor: "#c7b31f",
+        marginTop: 8,
+        marginRight: 4,
+        flexShrink: 0,
+    },
+
+    // ─── UTILITIES ────────────────────────────────────────────────────────────
     lightText: { fontWeight: "300" },
     regularText: { fontWeight: "400" },
     mediumText: { fontWeight: "500" },

@@ -2,7 +2,7 @@ import { NavigationContainer } from '@react-navigation/native';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import React from 'react';
 import HomeScreen from '../screens/HomeScreen';
-// import SkillDetailsScreen from '../screens/SkillDetailsScreen';
+import SkillDetails from '../screens/SkillDetail';
 
 export default function AppNavigator() {
     const Stack = createNativeStackNavigator();
@@ -23,14 +23,11 @@ export default function AppNavigator() {
                     component={HomeScreen}
                     options={{ headerShown: false }}
                 />
-                {/* <Stack.Screen
+                <Stack.Screen
                     name='SkillDetails'
-                    component={SkillDetailsScreen}
-                    options={{
-                        title: "Skill Details",
-                        headerBackTitle: "Back",
-                    }}
-                /> */}
+                    component={SkillDetails}
+                    options={{ title: "Skill Details" }}
+                />
             </Stack.Navigator>
         </NavigationContainer>
     );
