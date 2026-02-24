@@ -148,7 +148,7 @@ export const globalStyle1 = StyleSheet.create({
     },
     skillText: {
         color: colors.textPrimary,
-        fontSize: 11,
+        fontSize: 10,
         fontWeight: "600",
         textAlign: "center",
         letterSpacing: 0.3,
